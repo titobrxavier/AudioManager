@@ -1,5 +1,6 @@
 package com.TimoteoXavier.AudioManager.main;
 
+import com.TimoteoXavier.AudioManager.models.Favorites;
 import com.TimoteoXavier.AudioManager.models.Music;
 import com.TimoteoXavier.AudioManager.models.Podcast;
 
@@ -46,6 +47,11 @@ public class Main {
         for(int i = 0; i < 14; i++){
             race.share();
         }
+
+        Favorites fav = new Favorites();
+
+        fav.include(tls);
+        fav.include(race);
 
 
 
