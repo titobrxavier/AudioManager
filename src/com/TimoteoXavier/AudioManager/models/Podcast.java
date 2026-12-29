@@ -1,4 +1,6 @@
-public class Podcast extends Audio{
+package com.TimoteoXavier.AudioManager.models;
+
+public class Podcast extends Audio {
 
     private String pdcName;
     private int episodeNumber;

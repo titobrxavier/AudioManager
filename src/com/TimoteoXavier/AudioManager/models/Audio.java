@@ -1,10 +1,12 @@
+package com.TimoteoXavier.AudioManager.models;
+
 public class Audio {
 
     private String name;
     private int time;
     private int reproduction = 0;
     private int likes = 0;
-    private double scores;
+    private int score;
     private int shares = 0;
 
     public int getReproduction() {
@@ -12,7 +14,7 @@ public class Audio {
     }
 
     public void reproduce(){
-       reproduction ++;
+       this.reproduction ++;
     }
 
     public String getName() {
@@ -36,15 +38,15 @@ public class Audio {
     }
 
     public void like (){
-        likes++;
+        this.likes++;
     }
 
-    public double getScores() {
-        return scores;
+    public double getScore() {
+        return score;
     }
 
-    public void setScores(double scores) {
-        this.scores = scores;
+    public void setScore(int scores) {
+        this.score = scores;
     }
 
     public int getShares() {
@@ -52,6 +54,6 @@ public class Audio {
     }
 
     public void share() {
-        shares++;
+        this.shares++;
     }
 }
