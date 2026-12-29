@@ -20,4 +20,13 @@ public class Music extends Audio {
     public void setAlbum(String album) {
         this.album = album;
     }
+
+    @Override
+    public double getScore() {
+        if (this.getReproduction() >= 450) {
+            return 10;
+        } else {
+            return 7;
+        }
+    }
 }

@@ -20,4 +20,19 @@ public class Podcast extends Audio {
     public void setEpisodeNumber(int episodeNumber) {
         this.episodeNumber = episodeNumber;
     }
+
+    @Override
+    public double getScore(){
+        if (this.getReproduction() <= this.getLikes()*2){
+            return 10;
+        } else  if (this.getReproduction() <= this.getLikes()*3){
+            return 8;
+        } else  if (this.getReproduction() <= this.getLikes()*4){
+            return 5;
+        } else  if (this.getLikes() == 0){
+            return 0;
+        } else
+
+        return 0;
+    }
 }
